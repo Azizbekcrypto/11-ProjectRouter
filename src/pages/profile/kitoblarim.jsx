@@ -1,7 +1,7 @@
 import React from 'react'
 
-export const kitoblarim = () => {
+export const Kitoblarim = () => {
   return (
-    <div>Китобларим</div>
+    <div>Китобларим hali qo'shilmagan</div>
   )
 }
